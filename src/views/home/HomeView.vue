@@ -1,6 +1,6 @@
 <script setup>
-// import TheWelcome from '../../components/TheWelcome.vue' 
-import Footer from '../../components/footer/footer.vue' 
+// import TheWelcome from '../../components/TheWelcome.vue'
+import Footer from '../../components/footer/footer.vue'
 import { ref,watch,onMounted,computed,onUnmounted,getCurrentInstance} from 'vue'
 
 const topImgList = ref([
@@ -20,13 +20,13 @@ const topImgList = ref([
 const timer = ref(null)
 
 onMounted(() => {
-  
+
   timer.value = setInterval(function(){
     swiperFun()
   },3000)
 })
 onUnmounted(() => {
-  
+
   clearInterval(timer.value)
   timer.value = null
 })
@@ -34,7 +34,7 @@ onUnmounted(() => {
 function swiperFun(){
   topImgList.value.push(topImgList.value[0])
   topImgList.value.shift()//删除数组第一个元素
-  
+
 }
 function getImageUrl(name) {
     return new URL(`/src/assets/img/home/chain/${name}.png`, import.meta.url).href;
@@ -54,7 +54,7 @@ function openWindow(e) {
         <div class="top">
           <div class="title">
             <img class="brackets" src="../../assets/img/home/top-left.png" alt="">
-            
+
             <div class="swiper-box">
               <div class="item" v-for="(item,index) in topImgList" :key="index">
                 <!-- <img class="polygon" src="../../assets/img/home/matic.png" alt="">
@@ -62,7 +62,7 @@ function openWindow(e) {
                 <img class="polygon" :src="getImageUrl(item.name)" alt="">
                 <span>{{ item.type }}</span>
               </div>
-             
+
             </div>
             <img class="brackets" src="../../assets/img/home/top-right.png" alt="">
             <span>Ecosystem</span>
@@ -198,11 +198,11 @@ function openWindow(e) {
             <img @click="openWindow('https://x.com/metaspacedao')" src="../../assets/img/home/build/17.png" alt="">
             <img @click="openWindow('https://x.com/C_ChainOfficial')" src="../../assets/img/home/build/18.png" alt="">
           </div>
-          
+
           <div class="flex-row">
             <img @click="openWindow('https://t.me/polysphere_cn')" src="../../assets/img/home/build/19.png" alt="">
           </div>
-          
+
         </div>
         <div class="build-protcol">
           <p class="title">
@@ -210,7 +210,7 @@ function openWindow(e) {
             <span class="color">SMT protocol</span>
           </p>
           <div class="protcol-box">
-            <div class="item" @click="openWindow('https://smartmall.gitbook.io/guide/protocol/erc-7527-smt')">
+            <div class="item" @click="openWindow('https://smartmall.gitbook.io/smartmall-empowering-web3-for-everyone/core-technology/protocol-layer#erc-7527-smt')">
               <div class="title-box">
                 <img src="../../assets/img/home/build/icon-1.png" alt="">
                 <div class="tight-c">
@@ -229,7 +229,7 @@ function openWindow(e) {
                 ERC-7527, also known as the Token Bound FunctionOracle Automated Market Maker (FOAMM), is a protocol designed to enhance the NFT ecosystemthrough a trustless framework. It aims to address the challenges
               </p>
             </div>
-            <div class="item" @click="openWindow('https://smartmall.gitbook.io/guide/protocol/smt-80-20-revenue-sharing-protocol-specification')">
+            <div class="item" @click="openWindow('https://smartmall.gitbook.io/smartmall-empowering-web3-for-everyone/core-technology/protocol-layer#smt-80-20-revenue-sharing-protocol-specification-version-1.0')">
               <div class="title-box">
                 <img src="../../assets/img/home/build/icon-2.png" alt="">
                 <div class="tight-c">
@@ -251,7 +251,7 @@ function openWindow(e) {
                 The SMT 80/20 Revenue Sharing Protocole establishes a standardized method for automatic revenue distribution within the SmartMall Token ecosystem, utilizing a fixed 80/20 split mechanism.
               </p>
             </div>
-            <div class="item" @click="openWindow('https://smartmall.gitbook.io/guide/protocol/smt-dynamic-minting-protocol-specification')">
+            <div class="item" @click="openWindow('https://smartmall.gitbook.io/smartmall-empowering-web3-for-everyone/core-technology/protocol-layer#smt-dynamic-minting-protocol-specification-protocol-identifier-smt-dynamic-minting-version-1.0')">
               <div class="title-box">
                 <img src="../../assets/img/home/build/icon-3.png" alt="">
                 <div class="tight-c">
@@ -275,7 +275,7 @@ function openWindow(e) {
             </div>
           </div>
           <div class="protcol-box protcol-box-bottom">
-            <div class="item" @click="openWindow('https://smartmall.gitbook.io/guide/middleware-solutions')">
+            <div class="item" @click="openWindow('https://smartmall.gitbook.io/smartmall-empowering-web3-for-everyone/core-technology/core-technology-components#middleware-solutions')">
               <div class="title-box">
                 <img src="../../assets/img/home/build/icon-4.png" alt="">
                 <div class="tight-c">
@@ -318,7 +318,7 @@ function openWindow(e) {
                 Explore a growing ecosystem of apps with Smartmall.
               </p>
             </div>
-            
+
           </div>
         </div>
       </div>
@@ -367,7 +367,7 @@ function openWindow(e) {
           Connect with Smartmall.
         </p>
         <div class="connect-item">
-          <div class="item" @click="openWindow('https://smartmall.gitbook.io/guide/smartmall-platform-overview')">
+          <div class="item" @click="openWindow('https://smartmall.gitbook.io/smartmall-empowering-web3-for-everyone/platform-overview/underlying-technology')">
             <div class="up">
               <img class="icon" src="../../assets/img/home/connect/icon-1.png" alt="">
               <img class="right-icon" src="../../assets/img/home/connect/top-right.png" alt="">
@@ -382,7 +382,7 @@ function openWindow(e) {
             </div>
 
           </div>
-          <div class="item" @click="openWindow('https://smartmall.gitbook.io/guide/contact-us')">
+          <div class="item" @click="openWindow('https://smartmall.gitbook.io/smartmall-empowering-web3-for-everyone/help/contact-us')">
             <div class="up">
               <img class="icon" src="../../assets/img/home/connect/icon-2.png" alt="">
               <img class="right-icon" src="../../assets/img/home/connect/top-right.png" alt="">
@@ -402,7 +402,7 @@ function openWindow(e) {
           <div class="item" @click="openWindow('https://x.com/SmartMall_ai')">
             <div class="up">
               <img class="icon" src="../../assets/img/home/connect/icon-3.png" alt="">
-              
+
               <div class="right-c" >
                 <p>@smartmall_ai</p>
                 <img class="right-icon" src="../../assets/img/home/connect/top-right.png" alt="">
@@ -417,7 +417,7 @@ function openWindow(e) {
           <div class="item" @click="openWindow('https://t.me/smartmallAI')">
             <div class="up">
               <img class="icon" src="../../assets/img/home/connect/icon-4.png" alt="">
-              
+
               <div class="right-c" >
                 <p>@smartmall_ai</p>
                 <img class="right-icon" src="../../assets/img/home/connect/top-right.png" alt="">
@@ -432,7 +432,7 @@ function openWindow(e) {
           <div class="item" >
             <div class="up">
               <img class="icon" src="../../assets/img/home/connect/icon-5.png" alt="">
-              
+
               <div class="right-c" >
                 <p>@smartmall_ai</p>
                 <img class="right-icon" src="../../assets/img/home/connect/top-right.png" alt="">

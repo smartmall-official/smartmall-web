@@ -16,7 +16,7 @@
                         <a href="javascript:void(0);" >
                             <img src="../../assets/img/footer/2.png" alt="">
                         </a>
-                        <a href="https://smartmall.gitbook.io/guide" target="_blank" rel="noopener noreferrer">
+                        <a href="https://smartmall.gitbook.io/smartmall-empowering-web3-for-everyone" target="_blank" rel="noopener noreferrer">
                             <img src="../../assets/img/footer/3.png" alt="">
                         </a>
                         <a href="https://t.me/smartmallAI" target="_blank" rel="noopener noreferrer">
@@ -29,7 +29,7 @@
                 </div>
             </div>
         </div>
-        
+
     </div>
 </template>
 
@@ -96,7 +96,7 @@
                 .left{
                     width: 100%;
                     padding: 0 15px;
-                    
+
                     justify-content: space-between;
                     margin-bottom: 20px;
                     box-sizing: border-box;
