@@ -105,23 +105,23 @@ function openWindow(e) {
             <img class="icon" src="../../assets/img/home/web3/icon1.png" alt="">
             <img class="tips-img" src="../../assets/img/home/web3/item-1.png" alt="">
             <p class="desc">
-              Anyone can enjoy the immersive experience through the 'smart mall', have an exclusive identity as a 'meta-resident', publish collections, and cast their own digital assets.
+              SmartMall supports deployment on more than 20 mainstream public blockchains, with a fully open-source ecosystem (complete GitHub repositories and fully open APIs/SDKs). It also provides one-stop incubation services covering technology, operations, marketing, and resources. Meanwhile, by offering a unified entry point, SmartMall enables traffic aggregation and significantly lowers the barriers to Web3 adoption.
             </p>
-            <p class="b-title">Advantage</p>
+            <p class="b-title">Advantages</p>
           </div>
           <div class="item item2">
             <img class="icon" src="../../assets/img/home/web3/icon2.png" alt="">
             <img class="tips-img"  src="../../assets/img/home/web3/item-2.png" alt="">
             <p class="desc">
-              NFT owners will receive corresponding rights and interests, and can enhance decentralized network value interaction while freely enjoying the ecological fun on the chain.
+              SmartMall offers differentiated benefits for different participants: developers enjoy free API access and technical support; entrepreneurs gain incubation services and resource connections; regular users can engage in platform governance and receive reward distributions; while investors benefit from revenue sharing and governance voting rights—together building a win-win Web3 ecosystem.
             </p>
-            <p class="b-title">Rights and interests</p>
+            <p class="b-title">Rights & Benefits</p>
           </div>
           <div class="item item3">
             <img class="icon" src="../../assets/img/home/web3/icon3.png" alt="">
             <img class="tips-img" src="../../assets/img/home/web3/item-3.png" alt="">
             <p class="desc">
-              A decentralized business network, is committed to building the NFT aggregation digital platform with the highest brand awareness, and becoming a bridge between traditional industries and Web3
+              To become a core Web3 infrastructure, enabling everyone to easily participate in Web3 value creation through open-source protocols and aggregated services.
             </p>
             <p class="b-title">Vision</p>
           </div>
